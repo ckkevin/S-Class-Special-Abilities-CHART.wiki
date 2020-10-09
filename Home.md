@@ -18,3 +18,4 @@ S4修复因子请自查各语言wiki 不再对照
 |S3:猛威の奮激 |S3:Furious Inspiration |S3: Persistent Fury |Increase Power (+4%) and Critical Hit Rate (+5%). Enhance PP efficiency(10% Natural PP recovery, 15% Active PP recovery, -5% PP Consumption).Effect resets when damage is taken. (180s Cooldown)|
 |S3:妙撃の志  |S3:Skilled Intent|S3: Precision Will |Increase Critical Hit Damage by 4%.|
 |S3:時流活与|S3:Flowing Exhilaration |S3: Timeflow Vitality|Recover 40% of your maximum HP every 40s.|
+|S3:輝勢の恵  |S3:Radiating Grace |S3:Luchent Grace |Increase Natural PP Recovery by 17%. |
