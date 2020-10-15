@@ -8,7 +8,7 @@ S4修复因子请自查各语言wiki 不再对照
 |S1:剛撃の志  |破損銃槍因子|S1:Offensive Intent |S1:Aggressive Will |Increase damage by 2%. |
 |S1:輝勢の恵  |紅龍XH|S1:Radiating Grace |S1:Luchent Grace |Increase Natural PP Recovery by 20%. |
 |S1:光子縮減  |破損步槍大炮雙槍因子|S1:Photon Reduction |S1:Photon Reduction |Reduce PP consumption by 7%. |
-|S2:妙技の巧  |破損雙頭雙小拳套因子|S2:Wise Skill |S2:Superior prowess |Increase Critical Hit Rate by 12%. |
+|S2:妙技の巧  |破損雙頭雙小拳套因子|S2:Wise Skill |S2: Skillful Adept |Increase Critical Hit Rate by 12%. |
 |S2:強闘の志  |MARS系武器因子|S2:Powering Intent |S2: Goliathslayer's Resolve |Increase damage dealt to bosses by 3%.  |
 |S2:裂砕の志  |騎士系列武器因子|S2:Rupturing Intent |S2: Partbreaker's Resolve |Increase damage against breakable parts by 3%.  |
 |S2:光子縮減  |紅龍XH|S2:Photon Reduction  |S2: Photon Reduction  |Reduce PP consumption by 10%.  |
